@@ -8,11 +8,8 @@ int main() {
     double price = 50000;
     int quantity = 2;
     const double sales_tax = 0.10;//sales tax is=10%
-    // hammad latif
+    //For tax calculation
     double totalwithouttax = price * quantity;
-    /*name=hammad
-    department= software engineering
-    section=A*/
     double total = totalwithouttax + (totalwithouttax *sales_tax);
     //for output
     cout << "Item: " << item << endl;
